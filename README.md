@@ -1,52 +1,65 @@
 # Hi there 👋 I'm Ernesto
 
-💻 Junior .NET Developer passionate about building scalable web applications and clean software architecture.
+💻 Backend-focused .NET developer working with C#, ASP.NET Core and PostgreSQL.
 
-🎓 Full Stack Developer Intern at **Kalbe Farma** (Feb 2025 – Feb 2026), where I helped build an internal performance-tracking system used across multiple business units and sites.
+🏢 Currently a .NET Developer (contract) at **IDStar**, working on a multi-tenant ERP.
 
----
-
-## 🏢 Featured: KFM Online — Internal Performance Tracking System (Kalbe Farma Internship)
-
-An internal web application used by Kalbe Farma to track and manage company-wide performance metrics. The system supports metrics setup, target approval workflows, results input/review, and dashboard reporting with audit trails.
-
-**My contributions:** I worked across the full stack — building Blazor frontend components (filter-heavy dashboards, cascading dropdowns, server-side paging data grids, table/chart toggles with Excel export), implementing business service and data access layers with Entity Framework Core and PostgreSQL, and writing unit tests (NUnit, bUnit) for business and data services. I contributed to the Master Data, Metrics Setup, Metrics Results, Metrics Targets, and Dashboard Reporting modules.
-
-**Architecture:** Layered CRUD with role-based access — Domain → Infrastructure (Data Service) → Application (Business Service) → Web (Blazor UI), with shared generic base classes for standard CRUD and audit-trail behavior. Highlights I worked on include role-scoped data access (users see only the business units/sites they're assigned to), custom year-range filtering beyond standard equality-based grid filters, and structured logging across the business service layer.
-
-**Tech stack:** C# · ASP.NET Core · Blazor · Entity Framework Core · PostgreSQL · NUnit · bUnit · Layered Architecture
-
-> 🔒 This is internal company software — the source code is confidential and not publicly shareable. Happy to walk through the architecture and design decisions in more detail during an interview or chat.
+🎓 Computer Science graduate from **Bina Nusantara University** (2026).
 
 ---
 
-## 📦 Also Built: FixItNow — Full-Stack Service Marketplace (Personal Project)
+## 💼 Current Work: Multi-Tenant ERP (IDStar, Sep 2026 – Present)
 
-A full-stack service marketplace connecting customers with local technicians for on-demand home services. Built with .NET 8, Blazor Server, SignalR, and PostgreSQL.
+- Developing accounts payable features, including payment voiding with reversal entries
+- Building file-import handlers that replace legacy Oracle programs, with validation against master data and fee calculation
+- Creating FastReport documents backed by PostgreSQL functions
+- Testing and debugging APIs, imports and report functions
 
-> ⚠️ This was previously deployed on Azure App Service; the Azure subscription has since expired, so the hosted demo is no longer live. Check out the [repo](https://github.com/ernesto-04/FixItNow) — it runs locally in a couple of minutes with .NET 8 and PostgreSQL.
+**Tech stack:** C# · .NET · EF Core · PostgreSQL · MediatR (CQRS) · Modular Monolith · FastReport
+
+---
+
+## 🏢 Internship: Performance Tracking System (Kalbe Farma, Feb 2025 – Feb 2026)
+
+Developed features for an internal web application that tracks performance metrics across business units and sites.
+
+- Built Blazor pages with filters, data grids, charts and Excel export
+- Implemented business and data access logic with role-based data access
+- Wrote NUnit and bUnit tests
+
+**Tech stack:** C# · ASP.NET Core · Blazor · EF Core · PostgreSQL · NUnit · bUnit
+
+---
+
+## 📦 Personal Project: FixItNow, Service Marketplace
+
+A service marketplace connecting customers with local technicians for on-demand home services. Built with .NET 8, Blazor Server, SignalR and PostgreSQL.
+
+> ⚠️ It was previously deployed on Azure App Service. The Azure subscription has expired, so the live demo is no longer available. The [repo](https://github.com/ernesto-04/FixItNow) runs locally with .NET 8 and PostgreSQL.
 
 ---
 
 ## 🚀 About Me
 
-- 🔨 Currently building full-stack web apps with **.NET 8**, **Blazor Server**, and **PostgreSQL**
-- 🌱 Deepening my understanding of **Clean Architecture**, **SignalR**, and cloud deployment
-- 🎯 Interested in backend development, system design, and scalable application architecture
-- 📚 Always looking to improve my code quality, project structure, and problem-solving approach
+- 🔨 Building backend features with **.NET** and **PostgreSQL**
+- 🌱 Learning more about **data structures and algorithms**, **Clean Architecture** and cloud deployment
+- 🎯 Interested in backend development and system design
 
 ---
 
 ## 🛠 Tech & Tools
 
 **Backend**
-ASP.NET Core · Entity Framework Core · SignalR · JWT Auth · REST APIs
+C# · ASP.NET Core · Entity Framework Core · MediatR · FluentValidation · SignalR · JWT Auth · REST APIs
 
 **Frontend**
-Blazor Server · MudBlazor · HTML/CSS
+Blazor · MudBlazor · HTML/CSS
 
 **Database**
 PostgreSQL · Azure PostgreSQL Flexible Server
 
-**Cloud & DevOps**
-Microsoft Azure App Service · Azure Blob Storage · Git & GitHub · Visual Studio 2022
+**Testing & Tools**
+NUnit · bUnit · Postman · DBeaver · FastReport · Git & GitHub · Visual Studio
+
+**Cloud**
+Azure App Service · Azure Blob Storage
